@@ -1,7 +1,7 @@
 [![CI](https://github.com/humbertodias/jmugen/actions/workflows/ci.yml/badge.svg)](https://github.com/humbertodias/jmugen/actions/workflows/ci.yml)
 [![CD](https://github.com/humbertodias/jmugen/actions/workflows/cd.yml/badge.svg)](https://github.com/humbertodias/jmugen/actions/workflows/cd.yml)
 [![pages](https://github.com/humbertodias/jmugen/actions/workflows/pages.yml/badge.svg)](https://github.com/humbertodias/jmugen/actions/workflows/pages.yml)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/humbertodias/jmugen)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue?logo=bookstack)](https://deepwiki.com/humbertodias/jmugen)
 ![GitHub all releases](https://img.shields.io/github/downloads/humbertodias/jmugen/total)
 
 
